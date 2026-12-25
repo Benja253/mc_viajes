@@ -95,7 +95,7 @@ i {
   background-color: var(--bg-card);
   border-radius: 1em;
   padding: 1.2em 1.5em;
-  width: 15em
+  width: 14em;
 }
 .card_icon {
   font-size: 0.8em;
