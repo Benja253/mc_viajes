@@ -4,7 +4,7 @@ const listCard = [
     id: 1,
     title: 'Traslado en ciudad',
     icon: ['fa-regular', 'fa-clock'],
-    description: 'CIUDAD Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos dicta mollitia optio provident, a ducimus, rem reprehenderit ut adipisci, consequuntur incidunt voluptas deleniti cum quia nisi aut facere corrupti omnis!'
+    description: 'Desplazamiento cómodo, seguro dentro de la ciudad, directo y sin tarifa sorpresa. tu auto de confianza para el día a día'
   },
   {
     id: 2,
@@ -39,7 +39,7 @@ document.getElementById("btn-llamar").addEventListener('click', () => {
 const emergente = document.getElementById('emergente')
 const icon = emergente.firstElementChild.firstElementChild.firstElementChild.firstElementChild.firstElementChild
 const title = emergente.firstElementChild.firstElementChild.lastElementChild
-const description = emergente.firstElementChild.lastElementChild
+const description = emergente.firstElementChild.children[1]
 
 function rellenarEmergente(id) {
   icon.classList.value = listCard[id-1].icon.join(' ')
@@ -62,6 +62,27 @@ document.getElementById("cardEncargo").addEventListener('click', () => {
 })
 
 emergente.addEventListener('click', e => {
-  emergente.classList.toggle('active')
   e.stopPropagation()
+  emergente.classList.toggle('active')
 })
+
+// Light y Dark Mode 
+
+const btnTema = document.getElementById("btnTheme");
+const temaGuardado = localStorage.getItem("tema");
+
+if (temaGuardado === "light") {
+  document.documentElement.setAttribute("data-theme", "light");
+}
+
+btnTema.addEventListener("click", () => {
+  const esClaro = document.documentElement.getAttribute("data-theme") === "light";
+
+  if (esClaro) {
+    document.documentElement.removeAttribute("data-theme");
+    localStorage.setItem("tema", "dark");
+  } else {
+    document.documentElement.setAttribute("data-theme", "light");
+    localStorage.setItem("tema", "light");
+  }
+});
