@@ -16,13 +16,13 @@
 [data-theme="light"] {
   --bg-color: #F4F5F6;
   --bg-card: #FFFFFF;
-  --bg-btn: #E6E9EE;
+  --bg-btn: #dadbdc;
   --bg-emergente: rgba(255, 255, 255, 0.2);
   --grey-color: #E2E6EC;
   --text-color: #17191B;
   --text-color-secondary: #5C646D;
-  --green-color: #C5E84D;
-  --green-bg-color: rgba(196, 232, 77, 0.09);
+  --green-color: #5b8c16;
+  --green-bg-color: #a4ff2641;
 
   .card {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.217);
@@ -147,6 +147,7 @@ i {
   }
   .card_description {
     margin-bottom: 2em;
+    line-height: 1.7;
   }
   .btn {
     width: 100%;

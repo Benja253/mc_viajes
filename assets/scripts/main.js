@@ -10,19 +10,19 @@ const listCard = [
     id: 2,
     title: 'Traslado en aeropuerto',
     icon: ['fa-solid', 'fa-plane-up'],
-    description: 'AEROPUERTO Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos dicta mollitia optio provident, a ducimus, rem reprehenderit ut adipisci, consequuntur incidunt voluptas deleniti cum quia nisi aut facere corrupti omnis!'
+    description: 'Puntual, cómodo y directo, desde tu puerta al Aeropuerto, ida o vuelta, con espacio para tu equipaje, aire acondicionado y sin estrés ni esperas'
   },
   {
     id: 3,
     title: 'Viajes en la región',
     icon: ['fa-solid', 'fa-route'],
-    description: 'REGION Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos dicta mollitia optio provident, a ducimus, rem reprehenderit ut adipisci, consequuntur incidunt voluptas deleniti cum quia nisi aut facere corrupti omnis!'
+    description: 'Servicio de traslado privado y ejecutivo desde Iquique hacia toda la región de Tarapacá y ciuadades aledañas, en vehículo climatizado, puerta a puerta y con atención personalizada a tu horario.'
   },
   {
     id: 4,
-    title: 'Envíos y encargos',
+    title: 'Encargos y Delivery',
     icon: ['fa-solid', 'fa-truck-arrow-right'],
-    description: 'ENCARGOS Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos dicta mollitia optio provident, a ducimus, rem reprehenderit ut adipisci, consequuntur incidunt voluptas deleniti cum quia nisi aut facere corrupti omnis!'
+    description: 'Servicio de encargo y delivery privado y directo en Iquique, Alto Hospicio y toda la región de Tarapacá. Retiros y entregas puerta a puerta, con toda la discreción, puntualidad y cuidado de tus paquetes, documentos o compras.'
   },
 
 ]
@@ -31,9 +31,17 @@ document.getElementById("btn-whatsapp").addEventListener('click', () => {
   const mensaje = encodeURIComponent("Hola Marco, quiero consultar por un viaje.");
   window.open(`https://wa.me/${TELEFONO}?text=${mensaje}`, "_blank");
 })
+document.getElementById("btnWhatsapp").addEventListener('click', () => {
+  const mensaje = encodeURIComponent("Hola Marco, quiero consultar por un viaje.");
+  window.open(`https://wa.me/${TELEFONO}?text=${mensaje}`, "_blank");
+})
 document.getElementById("btn-llamar").addEventListener('click', () => {
   window.location.href = `tel:+${TELEFONO}`;
 })
+document.getElementById("btnLlamar").addEventListener('click', () => {
+  window.location.href = `tel:+${TELEFONO}`;
+})
+
 
 // Funcionalidades de Card Emergente
 const emergente = document.getElementById('emergente')
