@@ -30,6 +30,15 @@
   .card_icon {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.134);
   }
+  .fa-sun {
+    display: initial;
+  }
+  .fa-moon {
+    display: none;
+  }
+  .btn-dark-light {
+    color: rgb(217, 159, 0);
+  }
 }
 
 * {
@@ -65,6 +74,17 @@ i {
 .body {
   padding: 2em 0.5em;
 }
+.btn-dark-light {
+  position: absolute;
+  top: 0.5em;
+  right: 0.8em;
+  color: white;
+  width: 2.5em;
+  aspect-ratio: 1/1;
+  font-size: 2em;
+  padding: 0.5em;
+  border-radius: 3em;
+}
 .header {
   display: flex;
   flex-direction: column;
@@ -82,8 +102,13 @@ i {
   width: min-content;
   i {
     position: relative;
-    left: 0.15em;
   }
+}
+.fa-sun {
+  display: none;
+}
+.fa-moon {
+  display: initial;
 }
 .header_title {
   font-size: 1.8em;
